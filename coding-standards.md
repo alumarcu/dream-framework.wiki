@@ -6,3 +6,6 @@ Django Models:
 - Explicitly declare the function or class you import (not xx.Foo, but from xx import Foo)
 - Always use absolute paths for imports
 - Class properties should only be declared in class constructor, unless static properties or constants
+
+PEP-8 with the following exceptions:
+- Max line length is 120
