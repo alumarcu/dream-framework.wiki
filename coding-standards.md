@@ -8,4 +8,4 @@ Django Models:
 - Class properties should only be declared in class constructor, unless static properties or constants
 
 PEP-8 with the following exceptions:
-- Max line length is 120
+- Max line length is 100
